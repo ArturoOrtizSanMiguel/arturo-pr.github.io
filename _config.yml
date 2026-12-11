@@ -1,0 +1,22 @@
+# Technical settings. Your content lives in the _data folder
+# (edit it through Pages CMS, or by hand). You rarely need this file.
+
+# Menu at the top of every page.
+nav:
+  - title: Home
+    url: index.html
+  - title: Publications
+    url: publications.html
+  - title: Teaching
+    url: teaching.html
+  - title: CV
+    url: cv.html
+
+lang: en
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  math_engine: mathjax   # turns $$...$$ into math that KaTeX renders
+exclude:
+  - README.md

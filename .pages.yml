@@ -1,0 +1,139 @@
+# Pages CMS configuration (https://pagescms.org): the forms you see in the editor.
+
+media:
+  input: assets/uploads
+  output: /assets/uploads
+
+content:
+  - name: profile
+    label: Home page and contact
+    type: file
+    path: _data/profile.yml
+    fields:
+      - { name: name, label: Name, type: string }
+      - { name: tagline, label: Tagline under your name, type: string }
+      - { name: position, label: Position (shown in search results), type: string }
+      - name: bio
+        label: About me
+        type: text
+        description: "Blank line = new paragraph. Links: [text](https://...)"
+      - name: header_image
+        label: Header photo
+        type: image
+        description: Wide photo behind your name. Leave empty to show the graph drawing.
+      - name: photos
+        label: Photo row
+        type: object
+        list: true
+        fields:
+          - { name: image, label: Photo, type: image }
+          - { name: caption, label: Caption, type: string }
+      - { name: email, label: Email, type: string }
+      - { name: phone, label: Phone (leave empty to hide), type: string }
+      - { name: office, label: Office (leave empty to hide), type: string }
+      - name: cv_pdf
+        label: CV PDF
+        type: file
+        description: Adds a "Download my CV" button to the CV page.
+      - name: links
+        label: Links
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Label, type: string }
+          - { name: url, label: URL, type: string }
+
+  - name: publications
+    label: Papers
+    type: file
+    path: _data/publications.yml
+    list: true
+    fields:
+      - { name: title, label: Title, type: string }
+      - name: status
+        label: Status
+        type: string
+        description: Leave empty for posted papers. Write e.g. "In preparation" to list it under In progress.
+      - { name: authors, label: Authors, type: string }
+      - { name: year, label: Year, type: string }
+      - { name: venue, label: Journal reference (empty = preprint), type: string }
+      - { name: arxiv, label: arXiv number (e.g. 2601.20988), type: string }
+      - { name: doi, label: DOI (e.g. 10.1214/23-ECP529), type: string }
+      - { name: description, label: Description, type: text }
+      - { name: image, label: Figure, type: image }
+
+  - name: projects
+    label: Undergraduate projects
+    type: file
+    path: _data/projects.yml
+    list: true
+    fields:
+      - { name: title, label: Title, type: string }
+      - { name: term, label: Term (e.g. Fall 2021), type: string }
+      - { name: description, label: Description, type: text }
+      - { name: image, label: Figure, type: image }
+      - { name: pdf, label: Paper / essay PDF, type: file }
+      - { name: slides, label: Slides, type: file }
+
+  - name: talks
+    label: Talks
+    type: file
+    path: _data/talks.yml
+    list: true
+    fields:
+      - { name: title, label: Title, type: string }
+      - { name: event, label: Event and place, type: string }
+      - { name: date, label: Date, type: string }
+
+  - name: courses
+    label: Courses taught
+    type: file
+    path: _data/courses.yml
+    list: true
+    fields:
+      - { name: course, label: Course, type: string }
+      - { name: role, label: Role, type: string }
+      - { name: term, label: Term, type: string }
+      - { name: institution, label: Institution, type: string }
+      - { name: description, label: Description, type: text }
+
+  - name: mentoring
+    label: Mentoring
+    type: file
+    path: _data/mentoring.yml
+    list: true
+    fields:
+      - { name: program, label: Program, type: string }
+      - { name: term, label: Term, type: string }
+      - { name: institution, label: Institution, type: string }
+      - { name: description, label: Description, type: text }
+
+  - name: cv
+    label: CV (education, experience, skills)
+    type: file
+    path: _data/cv.yml
+    fields:
+      - name: education
+        label: Education
+        type: object
+        list: true
+        fields:
+          - { name: when, label: When, type: string }
+          - { name: what, label: What, type: string }
+          - { name: detail, label: Detail, type: string }
+      - name: experience
+        label: Research experience
+        type: object
+        list: true
+        fields:
+          - { name: when, label: When, type: string }
+          - { name: what, label: What, type: string }
+          - { name: detail, label: Detail, type: string }
+      - name: skills
+        label: Skills
+        type: object
+        list: true
+        fields:
+          - { name: when, label: When, type: string }
+          - { name: what, label: What, type: string }
+          - { name: detail, label: Detail, type: string }

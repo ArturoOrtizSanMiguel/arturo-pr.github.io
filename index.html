@@ -1,0 +1,60 @@
+---
+layout: default
+title: Home
+---
+{%- comment -%}
+  Everything on this page comes from _data/profile.yml
+  (in Pages CMS: "Home page and contact").
+{%- endcomment -%}
+{%- assign me = site.data.profile %}
+
+<section class="hero{% if me.header_image and me.header_image != "" %} hero-photo{% endif %}"
+  {%- if me.header_image and me.header_image != "" %}{% assign raw = me.header_image %}{% include fix-path.html %} style="background-image: url('{{ src }}')"{% endif %}>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <h1 class="hero-name">{{ me.name }}</h1>
+      <p class="hero-tagline">{{ me.tagline }}</p>
+    </div>
+    {%- unless me.header_image and me.header_image != "" %}
+    <div class="hero-figure" aria-hidden="true">{% include petersen.svg %}</div>
+    {%- endunless %}
+  </div>
+</section>
+
+<section class="about">
+  <h2>About me</h2>
+  <div class="bio">{{ me.bio | markdownify }}</div>
+  <p class="contact">
+    {%- if me.email and me.email != "" %}<a href="mailto:{{ me.email }}">{{ me.email }}</a>{% endif %}
+    {%- if me.phone and me.phone != "" %}<span>{{ me.phone }}</span>{% endif %}
+    {%- if me.office and me.office != "" %}<span>{{ me.office }}</span>{% endif %}
+    {%- for l in me.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+  </p>
+</section>
+
+{%- if me.photos and me.photos.size > 0 %}
+<section class="photo-row">
+  {%- for ph in me.photos %}
+  <figure>
+    {%- assign raw = ph.image %}{% include fix-path.html %}
+    <img src="{{ src }}" alt="{{ ph.caption }}" loading="lazy">
+    {%- if ph.caption and ph.caption != "" %}<figcaption>{{ ph.caption }}</figcaption>{% endif %}
+  </figure>
+  {%- endfor %}
+</section>
+{%- endif %}
+
+<section class="home-grid">
+  <a class="card" href="publications.html">
+    <span class="card-label">Publications</span>
+    <span class="card-text">Papers, preprints and projects</span>
+  </a>
+  <a class="card" href="teaching.html">
+    <span class="card-label">Teaching</span>
+    <span class="card-text">Courses and mentoring</span>
+  </a>
+  <a class="card" href="cv.html">
+    <span class="card-label">CV</span>
+    <span class="card-text">Education, experience, talks</span>
+  </a>
+</section>

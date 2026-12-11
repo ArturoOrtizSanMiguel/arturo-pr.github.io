@@ -1,0 +1,43 @@
+# Undergraduate projects, talks and essays. Shown on the Publications page.
+# Upload the PDF/slides through Pages CMS (or put them in assets/uploads) and the buttons appear.
+- title: Russell's Paradox
+  term: Spring 2022
+  description: Final essay for a course on paradoxes, proposing a modification to the ZFC axioms.
+  image: ""
+  pdf: ""
+  slides: ""
+
+- title: Schwarz–Christoffel Formula
+  term: Fall 2021
+  description: A talk on the Schwarz–Christoffel formula.
+  image: ""
+  pdf: ""
+  slides: ""
+
+- title: Geometry of Gerrymandering
+  term: Spring 2021
+  description: Fair partitions of convex polygons and compactness measures, applied to Puerto Rico's voting districts.
+  image: ""
+  pdf: ""
+  slides: ""
+
+- title: The Five Color Theorem
+  term: Spring 2021
+  description: Final presentation for a graph theory course.
+  image: ""
+  pdf: ""
+  slides: ""
+
+- title: Senators Project
+  term: Fall 2020
+  description: An Applied Math Directed Reading Program project using the singular value decomposition to analyze the voting patterns of Puerto Rico's senators. Continued in 2021 for a course and presented at Brown's SUMS in 2023.
+  image: ""
+  pdf: ""
+  slides: ""
+
+- title: Philosophy of Mathematics
+  term: Fall 2020
+  description: Final essay for a course on the philosophy of mathematics.
+  image: ""
+  pdf: ""
+  slides: ""

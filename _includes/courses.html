@@ -1,0 +1,12 @@
+<ul class="entries">
+{%- for c in site.data.courses %}
+  <li class="entry">
+    <span class="entry-when">{{ c.term }}</span>
+    <div class="entry-body">
+      <span class="entry-head">{{ c.course }}</span>
+      <span class="entry-sub">{{ c.role }}{% if c.institution and c.institution != "" %}, {{ c.institution }}{% endif %}</span>
+      {%- if show_desc and c.description and c.description != "" %}<p class="entry-desc">{{ c.description }}</p>{% endif %}
+    </div>
+  </li>
+{%- endfor %}
+</ul>

@@ -1,0 +1,43 @@
+# Research papers, newest first. Shown on the Publications and CV pages.
+# Papers with a "status" (e.g. In preparation) are listed under "In progress".
+- title: The Spectrum Counts Cycles and That's It
+  status: In preparation
+  authors: ""
+  description: Which homomorphism and injective counts are determined by the spectrum of a graph, over all graphs and over regular graphs.
+  image: ""
+
+- title: Non-backtracking homomorphisms of a graph
+  status: In preparation
+  authors: ""
+  description: Formulas for non-backtracking and backtracking homomorphism numbers, and the $$d$$-regular graph with the most closed non-backtracking walks.
+  image: ""
+
+- title: Maximizing subgraph counts in regular graphs
+  authors: Gabor Lippner, Arturo Ortiz San Miguel
+  year: "2026"
+  arxiv: "2601.20988"
+  description: Which $$d$$-regular graphs have the highest density of a fixed graph $$H$$, recast as an optimization problem over the eigenvalues. Disjoint copies of $$K_{d,d}$$ or $$K_{d+1}$$ win for large $$d$$; for 5-cycles in cubic graphs, the Petersen graph does.
+  image: ""
+
+- title: Cops and robbers on chess graphs
+  authors: S. Ambrose, E. Angelone, J. Chen, D. Ma, A. Ortiz San Miguel, W. Watanabe, S. Whitcomb, S. Wu
+  year: "2025"
+  arxiv: "2509.18516"
+  description: From the Northeastern NSMRP REU, where I was a mentor. One of the students was invited to present it at JMM.
+  image: ""
+
+- title: Burning games on strong path products
+  authors: S. Ambrose, E. Angelone, J. Chen, D. Ma, A. Ortiz San Miguel, W. Watanabe, S. Whitcomb, S. Wu
+  year: "2025"
+  arxiv: "2509.20572"
+  description: Also from the Northeastern NSMRP REU, where I was a mentor.
+  image: ""
+
+- title: Non-universality in clustered ballistic annihilation
+  authors: M. Junge, A. Ortiz San Miguel, L. Reeves, C. Rivera Sánchez
+  venue: Electronic Communications in Probability 28 (2023), 1–12
+  year: "2023"
+  arxiv: "2209.04470"
+  doi: 10.1214/23-ECP529
+  description: Research from the Summer 2022 NYC Discrete Mathematics REU at Baruch College, mentored by Prof. Matthew Junge. Presented at Duke's New Connections in Mathematics conference and at Brown's Undergraduate Math Colloquium and SUMS.
+  image: ""

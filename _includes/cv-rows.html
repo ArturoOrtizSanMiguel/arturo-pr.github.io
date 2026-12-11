@@ -1,0 +1,11 @@
+<ul class="entries">
+{%- for r in rows %}
+  <li class="entry">
+    <span class="entry-when">{{ r.when }}</span>
+    <div class="entry-body">
+      <span class="entry-head">{{ r.what }}</span>
+      {%- if r.detail and r.detail != "" %}<span class="entry-sub">{{ r.detail }}</span>{% endif %}
+    </div>
+  </li>
+{%- endfor %}
+</ul>

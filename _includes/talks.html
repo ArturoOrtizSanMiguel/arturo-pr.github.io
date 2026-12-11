@@ -1,0 +1,11 @@
+<ul class="entries">
+{%- for t in site.data.talks %}
+  <li class="entry">
+    <span class="entry-when">{{ t.date }}</span>
+    <div class="entry-body">
+      <span class="entry-head">{{ t.title }}</span>
+      <span class="entry-sub">{{ t.event }}</span>
+    </div>
+  </li>
+{%- endfor %}
+</ul>

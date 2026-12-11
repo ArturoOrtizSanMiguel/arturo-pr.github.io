@@ -1,0 +1,21 @@
+# CV sections. Publications, talks, courses and mentoring come from their own files.
+education:
+  - when: Expected 2028
+    what: Ph.D. in Mathematics, Northeastern University
+    detail: "Advisor: Prof. Gabor Lippner"
+  - when: "2023"
+    what: B.Sc. in Mathematics and B.A. in Applied Mathematics, Brown University
+    detail: ""
+
+experience:
+  - when: "2025"
+    what: Research mentor, NSMRP REU, Northeastern University
+    detail: ""
+  - when: Summer 2022
+    what: NYC Discrete Mathematics REU, Baruch College (CUNY)
+    detail: "Mentor: Prof. Matthew Junge"
+
+skills:
+  - when: Computing
+    what: Python, LaTeX
+    detail: ""

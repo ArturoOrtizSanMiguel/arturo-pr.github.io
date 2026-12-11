@@ -1,0 +1,56 @@
+{%- assign me = site.data.profile -%}
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.title != "Home" %}{{ page.title }} · {% endif %}{{ me.name }}</title>
+  <meta name="description" content="{{ me.name }}, {{ me.position }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  {%- assign here = page.url | remove_first: "/" -%}
+  {%- if here == "" -%}{%- assign here = "index.html" -%}{%- endif %}
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="site-name" href="index.html">{{ me.name }}</a>
+      <nav class="site-nav" aria-label="Main">
+        {%- for item in site.nav %}
+        <a href="{{ item.url }}"{% if item.url == here %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {%- endfor %}
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap page-{{ page.layout_class | default: 'plain' }}">
+    {%- if page.title and page.title != "Home" %}
+    <h1 class="page-title">{{ page.title }}</h1>
+    {%- endif %}
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© {{ site.time | date: "%Y" }} {{ me.name }}</span>
+      {%- if me.email and me.email != "" %}
+      <a href="mailto:{{ me.email }}">{{ me.email }}</a>
+      {%- endif %}
+      {%- for l in me.links %}
+      <a href="{{ l.url }}">{{ l.label }}</a>
+      {%- endfor %}
+      <span class="updated">Updated {{ site.time | date: "%B %Y" }}</span>
+    </div>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [
+      {left: '\\[', right: '\\]', display: true},
+      {left: '\\(', right: '\\)', display: false}
+    ], throwOnError: false});"></script>
+</body>
+</html>
