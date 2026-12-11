@@ -59,21 +59,11 @@ content:
       - { name: venue, label: Journal reference (empty = preprint), type: string }
       - { name: arxiv, label: arXiv number (e.g. 2601.20988), type: string }
       - { name: doi, label: DOI (e.g. 10.1214/23-ECP529), type: string }
-      - { name: description, label: Description, type: text }
+      - name: description
+        label: Description
+        type: text
+        description: "LaTeX works: $math$, \\emph{...}, \\textbf{...}. Blank line = new paragraph."
       - { name: image, label: Figure, type: image }
-
-  - name: projects
-    label: Undergraduate projects
-    type: file
-    path: _data/projects.yml
-    list: true
-    fields:
-      - { name: title, label: Title, type: string }
-      - { name: term, label: Term (e.g. Fall 2021), type: string }
-      - { name: description, label: Description, type: text }
-      - { name: image, label: Figure, type: image }
-      - { name: pdf, label: Paper / essay PDF, type: file }
-      - { name: slides, label: Slides, type: file }
 
   - name: talks
     label: Talks
@@ -81,29 +71,19 @@ content:
     path: _data/talks.yml
     list: true
     fields:
-      - { name: title, label: Title, type: string }
-      - { name: event, label: Event and place, type: string }
+      - { name: event, label: Event, type: string }
+      - { name: place, label: Place, type: string }
       - { name: date, label: Date, type: string }
+      - { name: title, label: Talk title (optional), type: string }
 
-  - name: courses
-    label: Courses taught
+  - name: teaching
+    label: Teaching and mentoring
     type: file
-    path: _data/courses.yml
+    path: _data/teaching.yml
     list: true
     fields:
-      - { name: course, label: Course, type: string }
+      - { name: title, label: Course or program, type: string }
       - { name: role, label: Role, type: string }
-      - { name: term, label: Term, type: string }
-      - { name: institution, label: Institution, type: string }
-      - { name: description, label: Description, type: text }
-
-  - name: mentoring
-    label: Mentoring
-    type: file
-    path: _data/mentoring.yml
-    list: true
-    fields:
-      - { name: program, label: Program, type: string }
       - { name: term, label: Term, type: string }
       - { name: institution, label: Institution, type: string }
       - { name: description, label: Description, type: text }

@@ -1,20 +1,40 @@
 # Talks, newest first. Shown on the CV page.
-- title: Maximizing subgraphs in regular graphs
-  event: Southeastern International Conference on Combinatorics, Graph Theory and Computing, Florida Atlantic University
-  date: March 2026
-
-- title: Senators Project
-  event: SUMS, Brown University
+- event: AMS Special Session on Quantum Information and Algebraic Graph Theory
+  place: Syracuse University
+  date: "2027"
+- event: 52nd Annual NY State Regional Graduate Mathematics Conference
+  place: Syracuse University
+  date: "2026"
+- event: 58th SEICCGTC
+  place: Florida Atlantic University
+  date: "2026"
+- event: 15th Nordic Combinatorial Conference (NORCOM)
+  place: Reykjavik, Iceland
+  date: "2025"
+- event: Integer Programming and Combinatorial Optimization (IPCO)
+  place: Johns Hopkins University
+  date: "2025"
+- event: AICoVE
+  place: University of Waterloo (virtual)
+  date: "2025"
+- event: Canadian Discrete and Algorithmic Mathematics Conference (CanaDAM)
+  place: Ottawa
+  date: "2025"
+- event: AMS Special Session on Random Walks on Graphs and Related Parameters
+  place: JMM
+  date: "2025"
+- event: Discrete Math Days
+  place: Alcalá de Henares, Madrid, Spain
+  date: "2024"
+- event: "CIMPA Research School: Bridges between Algebra & Combinatorics"
+  place: Popayán, Colombia
+  date: "2024"
+- event: Brown Symposium for Undergraduates in the Mathematical Sciences (SUMS), two talks
+  place: Brown University
   date: "2023"
-
-- title: Non-universality in clustered ballistic annihilation
-  event: SUMS, Brown University
-  date: ""
-
-- title: Non-universality in clustered ballistic annihilation
-  event: Undergraduate Math Colloquium, Brown University
-  date: ""
-
-- title: Non-universality in clustered ballistic annihilation
-  event: New Connections in Mathematics, Duke University
-  date: ""
+- event: New Connections in Math
+  place: Duke University
+  date: "2022"
+- event: Northeastern Graduate Student Seminar
+  place: Northeastern University
+  date: 2023–2026

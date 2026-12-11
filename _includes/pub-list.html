@@ -1,5 +1,5 @@
 {%- comment -%} Set pub_mode = "papers" or "progress", and show_desc = true for descriptions. {%- endcomment -%}
-<ol class="pubs">
+{% include nl.html %}<ol class="pubs">
 {%- for p in site.data.publications %}
 {%- assign has_status = false %}{% if p.status and p.status != "" %}{% assign has_status = true %}{% endif %}
 {%- if pub_mode == "progress" and has_status == false %}{% continue %}{% endif %}
@@ -10,7 +10,7 @@
       <span class="pub-title">{% if p.arxiv and p.arxiv != "" %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">{{ p.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</a>{% else %}{{ p.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif %}</span>
       {%- if p.authors and p.authors != "" %}<span class="pub-authors">{{ p.authors }}</span>{% endif %}
       <span class="pub-venue">{% if has_status %}<em>{{ p.status }}</em>{% elsif p.venue and p.venue != "" %}<em>{{ p.venue }}</em>{% else %}Preprint, {{ p.year }}{% endif %}</span>
-      {%- if show_desc and p.description and p.description != "" %}<p class="pub-desc">{{ p.description | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
+      {%- if show_desc and p.description and p.description != "" %}<div class="pub-desc tex"><p>{{ p.description | strip | escape | replace: nl, "</p><p>" }}</p></div>{% endif %}
       <span class="pub-links">
         {%- if p.arxiv and p.arxiv != "" %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a><a href="https://arxiv.org/pdf/{{ p.arxiv }}">PDF</a>{% endif -%}
         {%- if p.doi and p.doi != "" %}<a href="https://doi.org/{{ p.doi }}">Journal</a>{% endif -%}

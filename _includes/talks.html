@@ -3,8 +3,9 @@
   <li class="entry">
     <span class="entry-when">{{ t.date }}</span>
     <div class="entry-body">
-      <span class="entry-head">{{ t.title }}</span>
-      <span class="entry-sub">{{ t.event }}</span>
+      <span class="entry-head">{{ t.event }}</span>
+      {%- if t.place and t.place != "" %}<span class="entry-sub">{{ t.place }}</span>{% endif %}
+      {%- if t.title and t.title != "" %}<span class="entry-sub"><em>{{ t.title }}</em></span>{% endif %}
     </div>
   </li>
 {%- endfor %}

@@ -33,7 +33,7 @@ title: Home
 </section>
 
 {%- if me.photos and me.photos.size > 0 %}
-<section class="photo-row">
+<section class="photo-row photos-{{ me.photos.size }}">
   {%- for ph in me.photos %}
   <figure>
     {%- assign raw = ph.image %}{% include fix-path.html %}
@@ -47,7 +47,7 @@ title: Home
 <section class="home-grid">
   <a class="card" href="publications.html">
     <span class="card-label">Publications</span>
-    <span class="card-text">Papers, preprints and projects</span>
+    <span class="card-text">Papers and preprints</span>
   </a>
   <a class="card" href="teaching.html">
     <span class="card-label">Teaching</span>

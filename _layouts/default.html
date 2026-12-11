@@ -48,9 +48,22 @@
 
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
-    onload="renderMathInElement(document.body, {delimiters: [
-      {left: '\\[', right: '\\]', display: true},
-      {left: '\\(', right: '\\)', display: false}
-    ], throwOnError: false});"></script>
+    onload="renderTex()"></script>
+  <script>
+    // LaTeX-style text: $...$ and $$...$$ math, \emph{}, \textit{}, \textbf{}.
+    function renderTex() {
+      document.querySelectorAll('.tex').forEach(function (el) {
+        el.innerHTML = el.innerHTML
+          .replace(/\\(?:emph|textit)\{([^{}]*)\}/g, '<em>$1</em>')
+          .replace(/\\textbf\{([^{}]*)\}/g, '<strong>$1</strong>');
+      });
+      renderMathInElement(document.body, {delimiters: [
+        {left: '$$', right: '$$', display: false},
+        {left: '\\[', right: '\\]', display: true},
+        {left: '\\(', right: '\\)', display: false},
+        {left: '$', right: '$', display: false}
+      ], throwOnError: false});
+    }
+  </script>
 </body>
 </html>

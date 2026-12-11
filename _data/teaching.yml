@@ -1,0 +1,24 @@
+# Teaching and mentoring, newest first. Shown on the Teaching and CV pages.
+- title: MATH 2280 · Statistics and Software
+  role: Instructor of record
+  term: Fall 2026
+  institution: Northeastern University
+  description: Introductory probability and statistics. I reorganized the course to start with probability before descriptive statistics and to end with a student final project.
+
+- title: Directed Reading Program · Networks
+  role: Mentor
+  term: Fall 2026
+  institution: Northeastern University
+  description: A reading group on finding important nodes and weak points in networks, covering centrality measures, PageRank, max-flow/min-cut and a first look at spectral graph theory. The students wrote code to find the most important train station in Boston.
+
+- title: NSMRP REU
+  role: Research mentor
+  term: "2025"
+  institution: Northeastern University
+  description: Mentored undergraduate research teams on cops and robbers on chess graphs and on burning games. Both projects became papers.
+
+- title: Introduction to Proofs
+  role: Instructor
+  term: ""
+  institution: ""
+  description: ""

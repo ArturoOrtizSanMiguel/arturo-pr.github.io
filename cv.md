@@ -21,13 +21,9 @@ title: CV
 
 {% include talks.html %}
 
-## Teaching
+## Teaching and mentoring
 
-{% include courses.html %}
-
-## Mentoring
-
-{% include mentoring.html %}
+{% include teaching-list.html %}
 
 ## Skills
 
