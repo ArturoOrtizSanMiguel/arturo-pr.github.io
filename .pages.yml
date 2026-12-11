@@ -127,7 +127,7 @@ content:
       - { name: note, label: Note (optional), type: string }
 
   - name: cv
-    label: CV (education, experience, skills)
+    label: CV (education, experience)
     type: file
     path: _data/cv.yml
     fields:
