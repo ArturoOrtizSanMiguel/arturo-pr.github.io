@@ -1,20 +1,27 @@
 name: Arturo Ortiz San Miguel
 tagline: Mathematician
-position: PhD student in Mathematics, Northeastern University
-bio: |-
-  I'm a third-year PhD student in mathematics at [Northeastern University](https://cos.northeastern.edu/mathematics/), advised by Prof. Gabor Lippner. I graduated from Brown University in 2023 with a B.Sc. in Mathematics and a B.A. in Applied Mathematics.
+position: PhD Candidate in Mathematics, Northeastern University
+bio: >-
+  I'm a 4th year PhD candidate in mathematics at [Northeastern
+  University](https://cos.northeastern.edu/mathematics/), advised by Prof. Gabor
+  Lippner. I graduated from Brown University in 2023 with a B.Sc. in Mathematics
+  and a B.A. in Applied Mathematics.
 
-  I work in graph theory, combinatorics and probability, and I'm passionate about teaching. Math has taken me to Canada, Spain, Colombia, Iceland and Hungary.
-header_image: ""
-photos: []
+
+  I work in graph theory, combinatorics and probability, and I'm passionate
+  about teaching.
+header_image: /assets/uploads/PR View Pic.jpg
+photos:
+  - image: /assets/uploads/IMG_5262.jpg
+  - image: /assets/uploads/IMG_5304.JPG
+  - image: /assets/uploads/IMG_0945.JPG
+  - image: /assets/uploads/IMG_1412.jpg
+  - image: /assets/uploads/IMG_1703.jpg
+  - image: /assets/uploads/REU pic.webp
 email: ortizsanmiguel.a@northeastern.edu
-phone: ""
-office: ""
-cv_pdf: ""
+cv_pdf: /assets/uploads/Ortiz_San_Miguel_CV_v4.pdf
 links:
   - label: arXiv
     url: https://arxiv.org/search/?searchtype=author&query=Ortiz+San+Miguel%2C+Arturo
   - label: LinkedIn
     url: https://www.linkedin.com/in/arturoortizsanmiguel/
-  - label: GitHub
-    url: https://github.com/ArturoOrtizSanMiguel
