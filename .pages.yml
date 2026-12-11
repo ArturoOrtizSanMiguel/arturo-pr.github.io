@@ -84,13 +84,47 @@ content:
     label: Teaching and mentoring
     type: file
     path: _data/teaching.yml
+    fields:
+      - name: teaching
+        label: Teaching experience
+        type: object
+        list: true
+        fields:
+          - { name: group, label: Heading (role and place), type: string }
+          - { name: description, label: Description (optional), type: text }
+          - name: items
+            label: Items
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Course or project, type: string }
+              - { name: term, label: Term, type: string }
+              - { name: note, label: Note (optional), type: string }
+      - name: mentoring
+        label: Mentoring
+        type: object
+        list: true
+        fields:
+          - { name: group, label: Heading (role and place), type: string }
+          - { name: description, label: Description (optional), type: text }
+          - name: items
+            label: Items
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Course or project, type: string }
+              - { name: term, label: Term, type: string }
+              - { name: note, label: Note (optional), type: string }
+
+  - name: awards
+    label: Awards and grants
+    type: file
+    path: _data/awards.yml
     list: true
     fields:
-      - { name: title, label: Course or program, type: string }
-      - { name: role, label: Role, type: string }
-      - { name: term, label: Term, type: string }
-      - { name: institution, label: Institution, type: string }
-      - { name: description, label: Description, type: text }
+      - { name: title, label: Award or grant (with amount), type: string }
+      - { name: year, label: Year, type: string }
+      - { name: note, label: Note (optional), type: string }
 
   - name: cv
     label: CV (education, experience, skills)

@@ -1,0 +1,11 @@
+<ul class="entries">
+{%- for a in site.data.awards %}
+  <li class="entry">
+    <span class="entry-when">{{ a.year }}</span>
+    <div class="entry-body">
+      <span class="entry-head plain">{{ a.title }}</span>
+      {%- if a.note and a.note != "" %}<span class="entry-sub">{{ a.note }}</span>{% endif %}
+    </div>
+  </li>
+{%- endfor %}
+</ul>

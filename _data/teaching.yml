@@ -1,24 +1,64 @@
-# Teaching and mentoring, newest first. Shown on the Teaching and CV pages.
-- title: MATH 2280 · Statistics and Software
-  role: Instructor of record
-  term: Fall 2026
-  institution: Northeastern University
-  description: Introductory probability and statistics. I reorganized the course to start with probability before descriptive statistics and to end with a student final project.
+# Teaching experience and mentoring. Shown on the Teaching and CV pages.
+# Each group has a heading, an optional description, and a list of items (course/project + term).
+teaching:
+  - group: Instructor of Record
+    description: ""
+    items:
+      - title: Statistics & Software, Northeastern University
+        term: Fall 2026
+      - title: Mathematical Reasoning (Introduction to Proofs), Northeastern University
+        term: Fall 2024
 
-- title: Directed Reading Program · Networks
-  role: Mentor
-  term: Fall 2026
-  institution: Northeastern University
-  description: A reading group on finding important nodes and weak points in networks, covering centrality measures, PageRank, max-flow/min-cut and a first look at spectral graph theory. The students wrote code to find the most important train station in Boston.
+  - group: Program Assistant – Dialogue of Civilizations, Budapest, Hungary
+    description: A study-abroad program in Budapest grounded in the Hungarian tradition of mathematics, emphasizing problem-driven exploration and active student engagement. Assisted with instruction, grading, and mentoring in an intensive, hands-on learning environment.
+    items:
+      - title: Number Theory; Explorations in Mathematics
+        term: Summer 2025, 2026
 
-- title: NSMRP REU
-  role: Research mentor
-  term: "2025"
-  institution: Northeastern University
-  description: Mentored undergraduate research teams on cops and robbers on chess graphs and on burning games. Both projects became papers.
+  - group: Teaching Assistant, Northeastern University
+    description: ""
+    items:
+      - title: Calculus II for Science & Engineering
+        term: Spring 2026
+      - title: Graph Theory (Graduate); Graph Theory
+        term: Fall 2025
+      - title: Calculus for Business
+        term: Spring 2025
+      - title: Linear Algebra & Differential Equations; Multivariable Calculus
+        term: Summer 2024
+      - title: Calculus II for Science & Engineering
+        term: Spring 2024
+      - title: Numerical Analysis
+        term: Fall 2023
 
-- title: Introduction to Proofs
-  role: Instructor
-  term: ""
-  institution: ""
-  description: ""
+  - group: Teaching Assistant, Brown University
+    description: ""
+    items:
+      - title: Multivariable Calculus (3 semesters); Linear Algebra
+        term: 2021–2022
+
+mentoring:
+  - group: REU Mentor, Northeastern Summer Math Research Program (NSMRP)
+    description: ""
+    items:
+      - title: Burning Transitive Graphs
+        term: Summer 2026
+      - title: Pursuit-Evasion Games on Graphs
+        term: Summer 2025
+        note: Resulted in two submitted papers; student presentation at JMM 2026
+      - title: Number of Interlacing Triangles of Size n
+        term: Summer 2024
+
+  - group: Directed Reading Program (DRP) Mentor, Northeastern University
+    description: ""
+    items:
+      - title: Graph Theoretic Sports Analysis
+        term: Fall 2026
+      - title: Graph Burning and Asset Protection
+        term: Spring 2026
+      - title: Measuring Centrality and Vulnerability of the MBTA
+        term: Spring 2025
+      - title: PageRank on Supreme Court Cases
+        term: Spring 2024
+      - title: Ballistic Annihilation and Real Analysis
+        term: Fall 2023

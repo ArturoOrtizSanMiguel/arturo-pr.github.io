@@ -13,7 +13,8 @@ Hosted free on GitHub Pages. You edit it in Pages CMS, a free point-and-click ed
 | Home page and contact | Name, tagline, About me, header photo, photo row, email, links, CV PDF |
 | Papers | Publications page and CV (papers with a *Status* go under "In progress") |
 | Talks | CV page |
-| Teaching and mentoring | Teaching and CV pages |
+| Teaching and mentoring | Teaching and CV pages (grouped by role, each with its courses or projects) |
+| Awards and grants | CV page |
 | CV | Education, research experience, skills |
 
 Anything left empty is hidden on the site. Descriptions accept LaTeX: `$K_{d,d}$`, `\emph{...}`, `\textbf{...}`.

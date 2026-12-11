@@ -1,4 +1,4 @@
-# CV sections. Publications, talks, courses and mentoring come from their own files.
+# CV sections. Publications, talks, teaching, mentoring and awards come from their own files.
 education:
   - when: Expected 2028
     what: Ph.D. in Mathematics, Northeastern University
@@ -8,9 +8,6 @@ education:
     detail: ""
 
 experience:
-  - when: "2025"
-    what: Research mentor, NSMRP REU, Northeastern University
-    detail: ""
   - when: Summer 2022
     what: NYC Discrete Mathematics REU, Baruch College (CUNY)
     detail: "Mentor: Prof. Matthew Junge"

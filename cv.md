@@ -21,9 +21,17 @@ title: CV
 
 {% include talks.html %}
 
-## Teaching and mentoring
+## Teaching experience
 
-{% include teaching-list.html %}
+{% assign groups = site.data.teaching.teaching %}{% include teaching-list.html %}
+
+## Mentoring
+
+{% assign groups = site.data.teaching.mentoring %}{% include teaching-list.html %}
+
+## Awards and grants
+
+{% include awards.html %}
 
 ## Skills
 

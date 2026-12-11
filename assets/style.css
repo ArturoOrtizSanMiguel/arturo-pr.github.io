@@ -214,6 +214,11 @@ strong { font-weight: 600; }
 .entry-sub { color: var(--muted); font-size: 1rem; }
 .entry-desc { font-size: 1rem; margin: 0.35rem 0 0; }
 
+.group { margin-bottom: 1.75rem; }
+.group-title { font-size: 1.15rem; font-weight: 600; margin: 0 0 0.25rem; }
+.group-desc { font-size: 1rem; color: var(--muted); margin: 0 0 0.25rem; }
+.group .entry { padding: 0.35rem 0; }
+
 .button {
   display: inline-block;
   font-family: var(--sans);

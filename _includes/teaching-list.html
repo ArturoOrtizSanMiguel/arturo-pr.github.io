@@ -1,12 +1,18 @@
-{% include nl.html %}<ul class="entries">
-{%- for c in site.data.teaching %}
-  <li class="entry">
-    <span class="entry-when">{{ c.term }}</span>
-    <div class="entry-body">
-      <span class="entry-head">{{ c.title }}</span>
-      <span class="entry-sub">{{ c.role }}{% if c.institution and c.institution != "" %}, {{ c.institution }}{% endif %}</span>
-      {%- if show_desc and c.description and c.description != "" %}<div class="entry-desc tex"><p>{{ c.description | strip | escape | replace: nl, "</p><p>" }}</p></div>{% endif %}
-    </div>
-  </li>
+{%- comment -%} Set `groups` to site.data.teaching.teaching or .mentoring; `show_desc` shows group descriptions. {%- endcomment -%}
+{%- for g in groups %}
+<div class="group">
+  <h3 class="group-title">{{ g.group }}</h3>
+  {%- if show_desc and g.description and g.description != "" %}<p class="group-desc">{{ g.description }}</p>{% endif %}
+  <ul class="entries">
+  {%- for i in g.items %}
+    <li class="entry">
+      <span class="entry-when">{{ i.term }}</span>
+      <div class="entry-body">
+        <span class="entry-head plain">{{ i.title }}</span>
+        {%- if i.note and i.note != "" %}<span class="entry-sub">{{ i.note }}</span>{% endif %}
+      </div>
+    </li>
+  {%- endfor %}
+  </ul>
+</div>
 {%- endfor %}
-</ul>
