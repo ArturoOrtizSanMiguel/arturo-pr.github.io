@@ -123,9 +123,12 @@ strong { font-weight: 600; }
 .hero-figure .petersen { max-width: 11rem; margin-left: auto; }
 
 .hero-photo {
+  /* Full width on smaller screens, capped near the photo's own width on large ones. */
+  margin-left: max(calc(50% - 50vw), calc(50% - 36rem));
+  margin-right: max(calc(50% - 50vw), calc(50% - 36rem));
   background-size: cover;
   background-position: center;
-  min-height: clamp(18rem, 42vw, 28rem);
+  min-height: clamp(18rem, 45vw, 32rem);
   display: flex;
   align-items: flex-start;
   position: relative;
@@ -221,6 +224,10 @@ strong { font-weight: 600; }
   background: var(--accent);
   color: var(--bg);
   text-decoration: none;
+}
+
+@media (min-width: 72rem) {
+  .hero-photo { border-radius: 0 0 8px 8px; overflow: hidden; }
 }
 
 /* ── Small screens ───────────────────────────── */

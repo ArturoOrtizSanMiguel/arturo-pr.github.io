@@ -9,7 +9,7 @@ title: Home
 {%- assign me = site.data.profile %}
 
 <section class="hero{% if me.header_image and me.header_image != "" %} hero-photo{% endif %}"
-  {%- if me.header_image and me.header_image != "" %}{% assign raw = me.header_image %}{% include fix-path.html %} style="background-image: url('{{ src }}')"{% endif %}>
+  {%- if me.header_image and me.header_image != "" %}{% assign raw = me.header_image %}{% include fix-path.html %} style="background-image: url('{{ src }}'); background-position: {{ me.header_focus | default: '50% 50%' }}"{% endif %}>
   <div class="hero-inner">
     <div class="hero-text">
       <h1 class="hero-name">{{ me.name }}</h1>

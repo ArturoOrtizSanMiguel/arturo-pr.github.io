@@ -21,6 +21,10 @@ content:
         label: Header photo
         type: image
         description: Wide photo behind your name. Leave empty to show the graph drawing.
+      - name: header_focus
+        label: Header photo focus
+        type: string
+        description: 'Point of the photo to keep in view when it is cropped, as "x% y%" from the top-left. 50% 50% is the center.'
       - name: photos
         label: Photo row
         type: object
