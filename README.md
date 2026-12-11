@@ -15,7 +15,7 @@ Hosted free on GitHub Pages. You edit it in Pages CMS, a free point-and-click ed
 | Talks | CV page |
 | Teaching and mentoring | Teaching and CV pages (grouped by role, each with its courses or projects) |
 | Awards and grants | CV page |
-| CV | Education, research experience, skills |
+| CV | Education, research experience |
 
 Anything left empty is hidden on the site. Descriptions accept LaTeX: `$K_{d,d}$`, `\emph{...}`, `\textbf{...}`.
 

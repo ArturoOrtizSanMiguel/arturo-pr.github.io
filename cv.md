@@ -32,7 +32,3 @@ title: CV
 ## Awards and grants
 
 {% include awards.html %}
-
-## Skills
-
-{% assign rows = site.data.cv.skills %}{% include cv-rows.html %}
